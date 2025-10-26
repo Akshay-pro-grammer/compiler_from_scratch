@@ -1,0 +1,1 @@
+/usr/bin/c++ -O2 -g -DNDEBUG CMakeFiles/fast++.dir/src/main.cpp.o -o fast++ 

@@ -1,0 +1,4 @@
+/usr/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G "Unix Makefiles" -S /mnt/c/Users/hp/Desktop/advanced/compiler/fast++ -B /mnt/c/Users/hp/Desktop/advanced/compiler/fast++/cmake-build-debug-wsl
+-- Configuring done (0.2s)
+-- Generating done (2.1s)
+-- Build files have been written to: /mnt/c/Users/hp/Desktop/advanced/compiler/fast++/cmake-build-debug-wsl
